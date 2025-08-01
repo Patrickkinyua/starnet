@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STARNET KENYA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="satellite-orbit">
+  <img src="https://assets.dryicons.com/uploads/icon/preview/6610/small_2x_d08e71c7-a9b2-4327-965a-5be01dd5b983.png" alt="Satellite" class="satellite">
+</div>
+
+    <div class="container">
+        <header>
+            <h1>STARNET KENYA</h1>
+            <div class="underline"></div>
+        </header>
+        
+        <div class="info-box">
+            <p>Affordable Internet Packages (Available on all networks)</p>
+        </div>
+
+        <div class="packages">
+            <div class="package-card">
+                <p>7 Days - 25GB Ksh 99</p>
+            </div>
+            
+            <div class="package-card">
+                <p>14 Days - 45GB Ksh 169</p>
+            </div>
+            
+            <div class="package-card">
+                <p>30 Days - Unlimited Ksh 299</p>
+            </div>
+        </div>
+
+        <div class="support">
+            <p>Need help with your purchase?</p>
+           <a 
+  href="https://wa.me/254720061348?text=Hello%20STARNET%20KENYA%2C%20I%20need%20help%20with%20a%20package." 
+  class="whatsapp-btn" 
+  target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/767px-WhatsApp.svg.png" alt="WhatsApp">
+    WhatsApp Support
+</a>
+
+        </div>
+
+        <div class="processing">
+            <p>Processing</p>
+            <p class="clipboard">Till number copied to clipboard!</p>
+        </div>
+    </div>
+
+    <div class="modal" id="paymentModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Payment Instructions</h2>
+            <h3 id="selected-package"></h3>
+            
+            <div class="mpesa-instructions">
+                <p>GO TO MPESA ON YOUR PHONE</p>
+                <p>AND Send Ksh <span id="package-amount"></span> TO THE TILL NUMBER BELOW</p>
+                <p>↓</p>
+            </div>
+
+            <div class="till-number">
+                <p>Buy Goods Till Number:</p>
+                <div class="copy-section">
+                    <span>6568957</span>
+                    <button class="copy-btn" onclick="copyTillNumber()">
+                         Copy
+                    </button>
+                </div>
+            </div>
+
+            <div class="steps">
+                <h3>Follow these 9 Steps:</h3>
+                <ol>
+                    <li>Go to M-Pesa on your phone</li>
+                    <li>Select Buy Goods and Services</li>
+                    <li>Enter Till Number: 6568957</li>
+                    <li>Input the exact amount for your package</li>
+                    <li>Enter your M-Pesa PIN</li>
+                    <li>Confirm payment details and send</li>
+                    <li>Wait for confirmation SMS</li>
+                    <li>Your package activates within 5 minutes</li>
+                    <li>Enjoy your high-speed internet!</li>
+                </ol>
+                <p class="note">If any issues occur, contact support with your payment confirmation message.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

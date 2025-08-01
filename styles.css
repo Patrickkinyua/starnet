@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #006400;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #4CAF50;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 28px;
+}
+
+.underline {
+    width: 100px;
+    height: 3px;
+    background-color: #FFD700;
+    margin: 10px auto;
+}
+
+.info-box {
+    background-color: #E8F5E9;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.package-card {
+    background-color: #008000;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px 0;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.package-card:hover {
+    transform: scale(1.02);
+}
+
+.support {
+    text-align: center;
+    margin: 20px 0;
+    color: white;
+}
+
+.whatsapp-btn {
+    background-color: #25D366;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    margin: 10px auto;
+    cursor: pointer;
+}
+
+.whatsapp-btn img {
+    width: 20px;
+    margin-right: 10px;
+}
+
+.processing {
+    text-align: center;
+    color: white;
+}
+
+.clipboard {
+    color: #FFD700;
+    margin-top: 5px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.mpesa-instructions {
+    background-color: #E8F5E9;
+    padding: 15px;
+    margin: 15px 0;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.till-number {
+    background-color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.copy-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.copy-btn {
+    background-color: #008000;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.steps {
+    margin-top: 20px;
+}
+
+.steps ol {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+.steps li {
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.note {
+    font-style: italic;
+    color: #666;
+    font-size: 0.9em;
+    margin-top: 15px;
+}
+.modal-content {
+  max-height: 90vh;
+  overflow-y: auto;
+  scroll-behavior: smooth; /* optional but reinforces smoothness */
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.satellite-orbit {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  animation: orbit 4s ease-in-out infinite;
+  z-index: 999;
+}
+
+.satellite {
+  width: 100%;
+  height: auto;
+  animation: spin 6s linear infinite;
+}
+
+@keyframes orbit {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(15px);
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
